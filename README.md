@@ -70,3 +70,7 @@ daybook/
 - Sample data lives in `assets/js/store.js` (`WEEK`, `seedTasks`, `focus`, `sleep`).
 - Tokens (colors, radii, shadows, type scale) are all in `assets/css/tokens.css`.
 - To wire up a real backend, replace `Store.save()` / `load()` and the mock `finish()` in `auth.js`.
+
+## License
+
+This project is licensed under the ISC License. See [LICENSE](LICENSE) for details.
